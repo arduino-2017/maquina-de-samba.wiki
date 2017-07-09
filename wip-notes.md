@@ -94,3 +94,26 @@ sudo ./vmpk-0.6.2-linux-64bit-installer.run
 
 #######################
 
+#### Hydrogen configuration
+channel 1
+A4
+channel 1
+B4
+Preferences->midiSystem->
+midiDriver ALSA
+input None
+Channel 1
+#### VMPK config
+Enable midi input checked
+Midi in driver ALSA
+input midi connection Hydrogen:1
+Enable midi thru on midi output checked
+midi out driver ALSA
+Output midi connection Midi->Serial:0
+Show advanced connections checked
+#### Hairless Midi<->Serial bridge
+Serial midi bridge on checked
+Serial port ttyACM0
+Midi out not connected
+midi in VMPK output:0
+
